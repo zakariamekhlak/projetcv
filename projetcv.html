@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio - Étudiant Développement Digital</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+ 
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            font-size: 32px;
+        }
+
+        header p {
+            margin: 10px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #00bcd4;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 15px;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+            color: #00bcd4;
+            margin-bottom: 30px;
+        }
+
+        
+        .presentation {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .presentation img {
+            width: 150px;
+            border-radius: 50%;
+        }
+
+       
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .card span {
+            color: #00bcd4;
+            font-weight: bold;
+        }
+
+       
+        .education li {
+            margin-bottom: 15px;
+        }
+
+         
+        .skill {
+            margin-bottom: 15px;
+        }
+
+        .bar {
+            height: 10px;
+            background: #ddd;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+
+        .bar.html::after { content:""; display:block; height:100%; width:80%; background:#00bcd4; }
+        .bar.css::after { content:""; display:block; height:100%; width:70%; background:#00bcd4; }
+   
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+ 
+        @media (max-width: 600px) {
+            .presentation {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Zakaria Mekhlak</h1>
+    <p>Étudiant Développement Digital</p>
+    <a href="#contact" class="btn">Me contacter</a>
+</header>
+
+<section>
+    <h2>Présentation</h2>
+    <div class="presentation">
+        <img src="avatar.png" alt="Photo de profil">
+        <p>
+            Je suis étudiant en 1ère année OFPPT, spécialité Développement Digital.
+            J’apprends le développement web avec HTML, CSS et les bases de JavaScript.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Projets</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>Site Vitrine</h3>
+            <p>Site web statique en HTML et CSS.</p>
+            <span>HTML / CSS</span>
+        </div>
+        <div class="card">
+            <h3>Page Login</h3>
+            <p>Formulaire responsive.</p>
+            <span>HTML / CSS</span>
+        </div>
+        <div class="card">
+            <h3>Mini CV</h3>
+            <p>CV simple en une page.</p>
+            <span>HTML / CSS</span>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Éducation</h2>
+    <ul class="education">
+        <li><strong>OFPPT</strong> – Développement Digital (2025 - Présent)</li>
+        <li><strong>Baccalauréat</strong> – 2024</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Compétences</h2>
+    <div class="skill">
+        <p>HTML</p>
+        <div class="bar html"></div>
+    </div>
+    <div class="skill">
+        <p>CSS</p>
+        <div class="bar css"></div>
+    </div>
+   
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email : zakaria@email.com</p>
+    <p>Téléphone : 06 00 00 00 00</p>
+</section>
+
+<footer>
+    <p>© 2026 - Portfolio Étudiant OFPPT</p>
+</footer>
+
+</body>
+</html>
